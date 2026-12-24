@@ -21,8 +21,8 @@
   "distributions": {
     "tumbleweed": {
       "name": "tumbleweed",
-      "version": "20261222",
-      "base": "docker.io/opensuse/tumbleweed:latest@sha256:9cdb4eee08cefedac105795d49f7f274fe75cb93b67fa95652571640469ed283"
+      "version": "20261223",
+      "base": "docker.io/opensuse/tumbleweed:latest@sha256:5501129a1cd6d25971829059cc4a3fc1f7fcf40b3f5b7dd489c6cf0022c34310"
     }
   },
   "variants": [
